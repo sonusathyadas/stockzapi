@@ -59,7 +59,7 @@ claude-agent-sdk==0.1.48
 click==8.3.3
 clr_loader==0.2.10
 colorama==0.4.6
-cryptography==48.0.0
+cryptography==50.0.0
 distro==1.9.0
 docstring_parser==0.18.0
 durabletask==1.4.0
